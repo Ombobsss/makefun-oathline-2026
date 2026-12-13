@@ -1,0 +1,35 @@
+/* Oathline page shell: the game itself is drawn on one canvas,
+   so the page only centres it on a salt-flat backdrop. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(1100px 520px at 50% -8%, #2b5563 0%, rgba(43, 85, 99, 0) 62%),
+    linear-gradient(180deg, #0d1f28 0%, #102a35 55%, #0a1a21 100%);
+  color: #f3e9d2;
+  font-family: Georgia, "Times New Roman", serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+}
+#stage { width: min(1280px, 100%); }
+#board {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(244, 197, 66, 0.22);
+  cursor: pointer;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#fallback {
+  margin: 12px 4px 0;
+  font-size: 15px;
+  line-height: 1.5;
+  color: #cdbfa3;
+  text-align: center;
+}
